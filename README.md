@@ -9,12 +9,9 @@ The keyboard's ACPI table announces these keys, most of them after handling them
 
 ## Install
 
-The built driver is part of the [UX582 EFI](https://github.com/magnaprog/ASUS-ZenBook-Pro-Duo-15-OLED-UX582-Hackintosh). To use it in another EFI for this laptop:
+The driver is part of the [UX582 EFI](https://github.com/magnaprog/ASUS-ZenBook-Pro-Duo-15-OLED-UX582-Hackintosh). To use it in another EFI for this laptop, put `FunctionKeys.kext` into `EFI/OC/Kexts` and add it to `Kernel > Add` in `config.plist`, after AsusSMC, with `MinKernel` 22.0.0 and `MaxKernel` 25.99.99.
 
-1. Put `FunctionKeys.kext` into `EFI/OC/Kexts`.
-2. Add it to `Kernel > Add` in `config.plist`, after AsusSMC, with `MinKernel` 22.0.0 and `MaxKernel` 25.99.99.
-
-It runs on macOS Tahoe 26.7.5 with BIOS 305. On Ventura only an earlier version was tried. macOS 14 and 15 are untested.
+Tested on macOS Tahoe 26.7.5 with BIOS 305. On Ventura only an earlier version was tried. macOS 14 and 15 are untested.
 
 ## Build
 
@@ -24,6 +21,6 @@ Get [MacKernelSDK](https://github.com/acidanthera/MacKernelSDK) and Apple's comm
 SDK=/path/to/MacKernelSDK bash build.sh
 ```
 
-## License
+## License and disclaimer
 
-[GNU GPL v3](LICENSE)
+[GNU GPL v3](LICENSE), without any warranty. You use it at your own risk. This is an independent project, which ASUS and Apple did not make or approve.
