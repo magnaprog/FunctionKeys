@@ -7,6 +7,11 @@ A macOS driver for the ASUS ZenBook Pro Duo 15 OLED UX582LR. It tells programs w
 
 The keyboard's ACPI table announces these keys, most of them after handling them: `0x4E`, `0x4F`, `0x6A`, `0x6B`, `0x85`, and `0x86`. For each one the driver publishes the number as `Key` and notifies its clients. The notice carries the number itself plus `0x100`.
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="images/keys-dark.svg">
+  <img alt="The keys and their numbers: Fn + F6, touchpad, 0x6B. Fn + F10, camera, 0x85. Fn + F12, MyASUS in Windows, 0x86. ScreenPad key, 0x6A. Fn lock on, 0x4E, and off, 0x4F. FunctionKeys publishes the number as Key, and ScreenPad Workspace acts on it or shows its picture." src="images/keys.svg">
+</picture>
+
 ## Install
 
 The driver is part of the [UX582 EFI](https://github.com/magnaprog/ASUS-ZenBook-Pro-Duo-15-OLED-UX582-Hackintosh). To use it in another EFI for this laptop, put `FunctionKeys.kext` into `EFI/OC/Kexts` and add it to `Kernel > Add` in `config.plist`, after AsusSMC, with `MinKernel` 22.0.0 and `MaxKernel` 25.99.99.
