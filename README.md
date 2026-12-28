@@ -1,3 +1,5 @@
+<img src="images/icon.svg" width="128" height="128" alt="FunctionKeys icon">
+
 # FunctionKeys
 
 A macOS driver for the ASUS ZenBook Pro Duo 15 OLED UX582LR. It tells programs which function key was pressed, so ScreenPadWorkspace can show an indicator. The fan key belongs to [FanControl](https://github.com/magnaprog/FanControl).
