@@ -1,3 +1,5 @@
+// Copyright (c) 2026 Kevin Lee. Licensed under the GNU GPL v3. See LICENSE.
+
 // Tells programs about the Fn keys that the ASUS firmware handles itself or leaves to a program.
 #include "Firmware.h"
 
